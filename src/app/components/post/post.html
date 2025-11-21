@@ -1,0 +1,13 @@
+<div class="card mb-4" style="width: 18rem">
+  <img src="https://picsum.photos/200" class="card-img-top" alt="..." />
+  <div class="card-body ">
+    <h5 class="card-title fw-bold roboto">{{ post.title }}</h5>
+    <p class="card-text">{{ post.content }}</p>
+    <button class="btn btn-danger me-2" (click)="onDelete()">Delete</button>
+   <button class="btn btn-success me-2 "
+        [routerLink]="['/blog/edit', post.id]">
+  Update
+</button>
+
+  </div>
+</div>

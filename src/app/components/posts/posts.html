@@ -1,0 +1,5 @@
+<div class="row">
+  @for (p of posts; track p.id) {
+  <app-post class="col-12 {{ colClass }}" (onDeletePost)="deletePost(p)" [post]="p"></app-post>
+  }
+</div>
