@@ -8,7 +8,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:blog": "node dist/blog/server/server.mjs",
-    "db":"json-server --watch db.json"
+    "db": "json-server --watch db.json"
   },
   "prettier": {
     "printWidth": 100,
@@ -32,6 +32,7 @@
     "@angular/platform-server": "^20.3.0",
     "@angular/router": "^20.3.0",
     "@angular/ssr": "^20.3.11",
+    "@netlify/angular-runtime": "^3.0.1",
     "express": "^5.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
